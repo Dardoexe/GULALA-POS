@@ -1,0 +1,1 @@
+# Capa de modelos (se completa en etapas futuras)
